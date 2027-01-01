@@ -25,7 +25,6 @@ More views are in [Images](Task2_Robotic_Arm/Images).
 
 ## Status
 
-- Tasks 2, 3 and 4 were prepared with AI assistance (Claude). The arm's model and motion were generated through the SolidWorks 2027 API.
 - Task 2 simulates motion only. It does not include forces or motor dynamics.
 - Task 3 is a paper design. The program compiles for an Arduino Uno but has not been tested on hardware.
 - Task 4 is a proposal. Its timings are calculated, not measured.
