@@ -15,7 +15,7 @@ Four projects by Rawda Abdallah Ali based on the CodeAlpha Robotics & Automation
 
 ![Robotic arm moving a cube](Task2_Robotic_Arm/pick_and_place.gif)
 
-The model and motion were generated through the SolidWorks 2027 API with AI assistance (Claude). Open `RoboticArm.SLDASM` with all the part files in the same folder, or use `RoboticArm.STEP` in other CAD software. The joint angles for every frame are in `trajectory.csv`.
+Open `RoboticArm.SLDASM` with all the part files in the same folder, or use `RoboticArm.STEP` in other CAD software. The joint angles for every frame are in `trajectory.csv`.
 
 More views are in [Images](Task2_Robotic_Arm/Images).
 
@@ -25,7 +25,7 @@ More views are in [Images](Task2_Robotic_Arm/Images).
 
 ## Status
 
-- Tasks 2, 3 and 4 were prepared with AI assistance (Claude).
+- Tasks 2, 3 and 4 were prepared with AI assistance (Claude). The arm's model and motion were generated through the SolidWorks 2027 API.
 - Task 2 simulates motion only. It does not include forces or motor dynamics.
 - Task 3 is a paper design. The program compiles for an Arduino Uno but has not been tested on hardware.
 - Task 4 is a proposal. Its timings are calculated, not measured.
